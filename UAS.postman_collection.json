@@ -1,0 +1,67 @@
+{
+	"info": {
+		"_postman_id": "da0a82ff-3cf3-4eab-b251-eb2c1dd64a45",
+		"name": "UAS",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "47979527"
+	},
+	"item": [
+		{
+			"name": "Vendor A (Rakha)",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Vendor B (Febri)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://vendor-b.vercel.app/api/products",
+					"protocol": "https",
+					"host": [
+						"vendor-b",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"api",
+						"products"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Vendor C (Anisa)",
+			"request": {
+				"method": "GET",
+				"header": []
+			},
+			"response": []
+		},
+		{
+			"name": "Integrator (Tio)",
+			"request": {
+				"method": "GET",
+				"header": [],
+				"url": {
+					"raw": "https://anggota4.vercel.app/all",
+					"protocol": "https",
+					"host": [
+						"anggota4",
+						"vercel",
+						"app"
+					],
+					"path": [
+						"all"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
